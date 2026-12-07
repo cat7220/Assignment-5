@@ -3,7 +3,7 @@
 #include "storage.h"
 #include "display.h"
 void print_menu() {
-printf("\n===== Contact Book =====\n");
+printf("\n===== Contact Book: Edited =====\n");
 printf("1. Add a contact\n");
 printf("2. List all contacts\n");
 printf("3. Quit\n");
