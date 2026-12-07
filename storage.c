@@ -1,6 +1,6 @@
 #include <string.h>
 #include "storage.h"
-#include "validate.c"
+#include "validate.h"
 
 Contact contacts[MAX_CONTACTS];
 int contact_count = 0;
